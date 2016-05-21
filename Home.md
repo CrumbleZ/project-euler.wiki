@@ -7,3 +7,5 @@ The objective of this wiki is to relate to logics and mathematical principles th
 * Problem 3
   * [Prime factors](https://en.wikipedia.org/wiki/Prime_factor)
   * [Sieve of Eratosthenes](https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
+* Problem 5
+  * [Least Common Multiple](https://en.wikipedia.org/wiki/Least_common_multiple)
