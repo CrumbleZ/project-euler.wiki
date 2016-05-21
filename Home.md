@@ -3,3 +3,4 @@ The objective of this wiki is to relate to logics and mathematical principles th
 ## Mathematical principles
 
 * [Fibonacci Sequence](https://en.wikipedia.org/wiki/Fibonacci_number)
+* [Prime factors](https://en.wikipedia.org/wiki/Prime_factor)
