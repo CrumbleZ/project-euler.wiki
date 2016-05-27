@@ -11,3 +11,4 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Least Common Multiple](https://en.wikipedia.org/wiki/Least_common_multiple)
 * Problem 12
   * [Triangular Number](https://en.wikipedia.org/wiki/Triangular_number)
+  * [Number of divisors of a number](http://mathschallenge.net/library/number/number_of_divisors)
