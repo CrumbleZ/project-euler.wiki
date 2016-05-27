@@ -9,3 +9,5 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Sieve of Eratosthenes](https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
 * Problem 5
   * [Least Common Multiple](https://en.wikipedia.org/wiki/Least_common_multiple)
+* Problem 12
+  * [Triangular Number](https://en.wikipedia.org/wiki/Triangular_number)
