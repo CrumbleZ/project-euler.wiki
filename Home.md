@@ -12,3 +12,6 @@ The objective of this wiki is to relate to logics and mathematical principles th
 * Problem 12
   * [Triangular Number](https://en.wikipedia.org/wiki/Triangular_number)
   * [Number of divisors of a number](http://mathschallenge.net/library/number/number_of_divisors)
+* Problem 15
+  * [Pascal's Triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle)
+  * [Combinations](https://en.wikipedia.org/wiki/Combination)
