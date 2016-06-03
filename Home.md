@@ -15,3 +15,5 @@ The objective of this wiki is to relate to logics and mathematical principles th
 * Problem 15
   * [Pascal's Triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle)
   * [Combinations](https://en.wikipedia.org/wiki/Combination)
+* Problem 26
+  * [Repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal)
