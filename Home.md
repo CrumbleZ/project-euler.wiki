@@ -17,3 +17,4 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Combinations](https://en.wikipedia.org/wiki/Combination)
 * Problem 26
   * [Repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal)
+    * [Fractions with Prime denominators](https://en.wikipedia.org/wiki/Repeating_decimal#Fractions_with_prime_denominators)
