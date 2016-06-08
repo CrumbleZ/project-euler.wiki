@@ -18,3 +18,5 @@ The objective of this wiki is to relate to logics and mathematical principles th
 * Problem 26
   * [Repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal)
     * [Fractions with Prime denominators](https://en.wikipedia.org/wiki/Repeating_decimal#Fractions_with_prime_denominators)
+* Problem 31
+  * [Coin Change](http://www.algorithmist.com/index.php/Coin_Change)
