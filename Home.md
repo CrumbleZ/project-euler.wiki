@@ -20,3 +20,5 @@ The objective of this wiki is to relate to logics and mathematical principles th
     * [Fractions with Prime denominators](https://en.wikipedia.org/wiki/Repeating_decimal#Fractions_with_prime_denominators)
 * Problem 31
   * [Coin Change](http://www.algorithmist.com/index.php/Coin_Change)
+* Problem 61
+  * [Polygonal Numbers](https://en.wikipedia.org/wiki/Polygonal_number)
