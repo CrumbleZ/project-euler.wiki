@@ -1,4 +1,4 @@
-#Optimizations
+# Problem 1 : Multiples of 3 and 5
 The initial code was looking like this
 
 `print(sum(value for value in range(1000) if value % 3 == 0 or value % 5 == 0))`
