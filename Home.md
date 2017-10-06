@@ -1,5 +1,8 @@
 The objective of this wiki is to relate to logics and mathematical principles that I used and / or learned while solving problems at Project Euler
 
+#List of problems
+[Problem 1: Multiples of 3 and 5]
+
 ## Mathematical principles
 
 * Problem 2
