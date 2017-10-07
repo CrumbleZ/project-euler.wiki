@@ -1,8 +1,5 @@
 The objective of this wiki is to relate to logics and mathematical principles that I used and / or learned while solving problems at Project Euler
 
-#List of problems
-[Problem 1: Multiples of 3 and 5]
-
 ## Mathematical principles
 
 * Problem 2
@@ -12,6 +9,8 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Sieve of Eratosthenes](https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
 * Problem 5
   * [Least Common Multiple](https://en.wikipedia.org/wiki/Least_common_multiple)
+* Problem 7
+  * [Prime Counting Function](https://en.wikipedia.org/wiki/Prime-counting_function)
 * Problem 12
   * [Triangular Number](https://en.wikipedia.org/wiki/Triangular_number)
   * [Number of divisors of a number](http://mathschallenge.net/library/number/number_of_divisors)
