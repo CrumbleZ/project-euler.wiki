@@ -18,6 +18,7 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Pascal's Triangle](https://en.wikipedia.org/wiki/Pascal%27s_triangle)
   * [Combinations](https://en.wikipedia.org/wiki/Combination)
 * Problem 26
+  * [Multiplicative order of a number](https://en.wikipedia.org/wiki/Multiplicative_order)
   * [Repeating decimals](https://en.wikipedia.org/wiki/Repeating_decimal)
     * [Fractions with Prime denominators](https://en.wikipedia.org/wiki/Repeating_decimal#Fractions_with_prime_denominators)
 * Problem 31
