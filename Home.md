@@ -25,3 +25,5 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Coin Change](http://www.algorithmist.com/index.php/Coin_Change)
 * Problem 61
   * [Polygonal Numbers](https://en.wikipedia.org/wiki/Polygonal_number)
+* Problem 64
+  * [Continued Fraction expansion algorithm for square roots](https://en.wikipedia.org/wiki/Methods_of_computing_square_roots#Algorithm)
