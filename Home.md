@@ -27,3 +27,6 @@ The objective of this wiki is to relate to logics and mathematical principles th
   * [Polygonal Numbers](https://en.wikipedia.org/wiki/Polygonal_number)
 * Problem 64
   * [Continued Fraction expansion algorithm for square roots](https://en.wikipedia.org/wiki/Methods_of_computing_square_roots#Algorithm)
+* Problem 66
+  * [Diophantine equation](https://en.wikipedia.org/wiki/Diophantine_equation)
+    * [Pell's equation](https://en.wikipedia.org/wiki/Pell%27s_equation)
